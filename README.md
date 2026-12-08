@@ -12,3 +12,7 @@ with the version and the checksums of the binaries hosted on leia-cli's GitHub R
 don't edit it by hand: a hand edit is overwritten by the next release.
 
 leia has not been released yet, so the formula is not here yet.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
